@@ -2,27 +2,17 @@ Survey of existing portals:
 
 
 **Australian region**
-
 {|
-! style="text-align:left;"| Item
-! Amount
-! Cost
+|+ The table's caption
 |-
-|Orange
-|10
-|7.00
+|Cell 1 || Cell 2 || Cell 3
 |-
-|Bread
-|4
-|3.00
+|Cell A
+|Cell B
+|Cell C
 |-
-|Butter
-|1
-|5.00
-|-
-!Total
-|
-|15.00
+|Cell x
+|Cell y||Cell z
 |}
 
 **International**
