@@ -2,6 +2,7 @@ Survey of existing portals:
 
 
 **Australian region**
+
 {|
 |+ The table's caption
 |-
