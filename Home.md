@@ -13,4 +13,4 @@ This survey has been partitioned into the following blocks of work. There will b
 - Historical information (Acacia Pepler)
 - Advice for users (Justin Peter)
 
-The final block of work will information on how customers can make use of the existing information for their particular needs.
+The final block of work will information on how customers can make use of the existing information for their particular needs and for users on how to work in a space where different and possibly conflicting information is available from existing portals (e.g. CMIP5 v CMIP6) - 'Dealing with multiple sources'.
