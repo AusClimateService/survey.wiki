@@ -1,7 +1,7 @@
 Survey of existing portals:
 
 
-**Australian region**
+*Australian region
 
 {| class="wikitable"
 |+ Existing portals
@@ -16,4 +16,16 @@ Survey of existing portals:
 |}
 
 
-**International**
+*International
+
+{| class="wikitable"
+|+ Existing portals
+|-
+! Name !! Link !! Hazards included !! Notes
+|-
+| Example || Example || Example || Example
+|- 
+| Example || Example || Example || Example
+|-
+| Example || Example || Example || Example
+|}
