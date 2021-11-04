@@ -3,17 +3,18 @@ Survey of existing portals:
 
 **Australian region**
 
-{|
+{| class="wikitable"
 |+ The table's caption
+! Column header 1
+! Column header 2
+! Column header 3
 |-
-|Cell 1 || Cell 2 || Cell 3
+! Row header 1
+| Cell 2 || Cell 3
 |-
-|Cell A
-|Cell B
-|Cell C
-|-
-|Cell x
-|Cell y||Cell z
+! Row header A
+| Cell B
+| Cell C
 |}
 
 **International**
