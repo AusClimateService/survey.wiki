@@ -8,7 +8,7 @@ Survey of existing portals:
 |-
 ! Name !! Link !! Hazards included !! Notes
 |-
-| Example || Example || Example || Example
+| NRMA wild weather tracker || https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather || Example || Example
 |-
 | Example || Example || Example || Example
 |- 
