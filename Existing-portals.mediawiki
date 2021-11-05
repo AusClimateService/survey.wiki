@@ -29,7 +29,7 @@ Survey of existing portals:
 |-
 | Forecast Based Financing (IFRC) || https://www.forecast-based-financing.org/ || Geophysical Hydrological Climatological Meteorological Biological || The Anticipation Hub is an online knowledge and exchange platform for practitioners, scientists and policymakers to enhance their ability to anchor anticipatory action in the humanitarian sector, and subsequently reduce disaster risk and adapt to climate change.
 |- 
-| Red Cross/Crescent || https://www.ifrc.org/climate-smart-disaster-risk-reduction || Example || Example
+| Red Cross/Crescent || https://www.ifrc.org/climate-smart-disaster-risk-reduction || Example || Climate-smart disaster risk reduction: help communities around the world to reduce their risks, protect themselves and prepare for emergencies.
 |- 
 | Example || Example || Example || Example
 |-
