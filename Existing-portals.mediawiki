@@ -8,7 +8,7 @@ Survey of existing portals:
 |-
 ! Name !! Link !! Hazards included !! Notes
 |-
-| NRMA wild weather tracker || https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather || Example || Seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
+| NRMA wild weather tracker || https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather || Weather (past) || Seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
 |-
 | Example || Example || Example || Example
 |- 
