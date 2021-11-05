@@ -8,7 +8,7 @@ Survey of existing portals:
 |-
 ! Name !! Link !! Hazards included !! Notes
 |-
-| Forecast Based Financing (IFRC) || https://www.forecast-based-financing.org/ || Example || Example
+| Forecast Based Financing (IFRC) || https://www.forecast-based-financing.org/ || Example || The Anticipation Hub is an online knowledge and exchange platform for practitioners, scientists and policymakers to enhance their ability to anchor anticipatory action in the humanitarian sector, and subsequently reduce disaster risk and adapt to climate change.
 |- 
 | Example || Example || Example || Example
 |-
