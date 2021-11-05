@@ -33,7 +33,7 @@ Survey of existing portals:
 |- 
 | Red Cross/Crescent || https://www.ifrc.org/climate-smart-disaster-risk-reduction || Climatological || Climate-smart disaster risk reduction: help communities around the world to reduce their risks, protect themselves and prepare for emergencies. Three sections: Early warning, early action; Community knowledge and awareness raising; Improving disaster laws
 |- 
-| Example || Example || Example || Example
+| EasyXDI || https://easyxdi.com/ || Asset risk || You can search and analyse the extreme weather and climate risk on any infrastructure or property anywhere in the world from now to 2100
 |-
 | Example || Example || Example || Example
 |- 
