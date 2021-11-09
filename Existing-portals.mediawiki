@@ -39,7 +39,7 @@ Survey of existing portals:
 |- 
 | (USA) National Weather Service Climate Prediction Centre || https://www.cpc.ncep.noaa.gov/products/predictions/threats/threats.php || Meteorological Hydrological || U.S. Week-2 Hazards Outlook
 |- 
-| Example || Example || Example || Example
+| (USA) National Interagency Coordination Centre || https://www.predictiveservices.nifc.gov/outlooks/outlooks.htm || Fire || Monthly tercile risk outlooks, 7-day outlooks, regionally specific information, logistics/dispatch
 |-
 | Example || Example || Example || Example
 |-
