@@ -1,4 +1,9 @@
-Survey of existing portals:
+This collection includes portals which can be used to:
+- assess exposure
+- assess existing hazards
+- assess future hazards
+- survey mitigation advice for governments
+- plan for financial aid distribution
 
 # Australian region
 
