@@ -24,7 +24,7 @@ Survey of existing portals:
 
 *International
 
-{| class="wikitable" style="text-align: center; width: 200px; height: 200px;"
+{| class="wikitable"
 |+ Existing portals
 |-
 ! Name !! Link !! Hazards included !! Notes
