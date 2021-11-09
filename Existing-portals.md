@@ -75,4 +75,12 @@ Fire, temperature, and rainfall outlooks
 Climatalogical
 
 **Notes**
-Explore changes in heat, precipitation, wind, snow/ice, coastal elements 
+Explore changes in heat, precipitation, wind, snow/ice, coastal elements using the [regional synthesis](https://interactive-atlas.ipcc.ch/regional-synthesis)
+
+### [KNMI Climate Explorer](https://climexp.knmi.nl/start.cgi)
+
+**Hazards**
+Explore and derive climatalogical data to identify possible hazards.
+
+**Notes**
+The KNMI Climate Explorer is a tool to investigate the climate. Start by selecting a class of climate data from the right-hand menu. After you have selected the time series or fields of interest, you will be able to investigate it, correlate it to other data, and generate derived data from it.
