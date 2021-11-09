@@ -53,8 +53,11 @@ Fire
 ##### Notes
 Monthly tercile risk outlooks, 7-day outlooks, regionally specific information, logistics/dispatch
 
-
+[European Forest Fire Information System (EFFIS)](https://effis.jrc.ec.europa.eu/)
 ##### Hazards
+Fire
 ##### Notes
-
+[Long term forecasts](https://effis.jrc.ec.europa.eu/apps/effis.longterm.forecasts/)
+[Seasonal trend](https://effis.jrc.ec.europa.eu/apps/effis.statistics.portal/seasonal-trend/EU)
+[Current situation viewer](https://effis.jrc.ec.europa.eu/apps/effis_current_situation/index.html)
 
