@@ -1,5 +1,6 @@
 Survey of existing portals:
 
+[GA Australian Exposure Information Platform (AEIP)](https://www.aeip.ga.gov.au/)
 
 *Australian region
 
