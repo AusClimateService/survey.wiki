@@ -1,7 +1,6 @@
 Survey of existing portals:
 
-[GA Australian Exposure Information Platform (AEIP)](https://www.aeip.ga.gov.au/)
-
+[I'm an inline-style link](https://www.google.com)
 *Australian region
 
 {| class="wikitable" style="width:6em;"
@@ -9,7 +8,7 @@ Survey of existing portals:
 |-
 ! Name !! Link !! Hazards included !! Notes
 |-
-| [GA Australian Exposure Information Platform (AEIP)](https://www.aeip.ga.gov.au/) || https://www.aeip.ga.gov.au/ || NA || The Australian Exposure Information Platform (AEIP) provides information on building, businesses and people; public facilities and infrastructure assets; agricultural commodities, and environmental holdings within Australia.
+| GA Australian Exposure Information Platform (AEIP) || https://www.aeip.ga.gov.au/ || NA || The Australian Exposure Information Platform (AEIP) provides information on building, businesses and people; public facilities and infrastructure assets; agricultural commodities, and environmental holdings within Australia.
 |-
 | NRMA wild weather tracker || https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather || Weather (past) || Seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
 |-
