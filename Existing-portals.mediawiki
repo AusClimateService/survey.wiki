@@ -3,7 +3,7 @@ Survey of existing portals:
 
 *Australian region
 
-{| class="wikitable"
+{| class="wikitable" style="width:6em;"
 |+ Existing portals
 |-
 ! Name !! Link !! Hazards included !! Notes
