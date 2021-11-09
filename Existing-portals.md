@@ -63,7 +63,7 @@ Monthly tercile risk outlooks, 7-day outlooks, regionally specific information, 
 
 ### [European Forest Fire Information System (EFFIS)](https://effis.jrc.ec.europa.eu/)
 **Hazards**
-Fire
+Fire, temperature, and rainfall outlooks
 
 **Notes**
 [Long term forecasts](https://effis.jrc.ec.europa.eu/apps/effis.longterm.forecasts/)
