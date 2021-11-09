@@ -37,7 +37,7 @@ Survey of existing portals:
 |-
 | (USA) National Weather Service Enhanced Data Display || https://preview.weather.gov/edd/ || Meteorological Hydrological || Shows areas with current advisories and warnings with impact information (population, area, infrastructure). Shows forecast uncertainty, observations, satellite, storm reports, webcams.
 |- 
-| Example || Example || Example || Example
+| (USA) National Weather Service Climate Prediction Centre || https://www.cpc.ncep.noaa.gov/products/predictions/threats/threats.php || Meteorological Hydrological || U.S. Week-2 Hazards Outlook
 |- 
 | Example || Example || Example || Example
 |-
