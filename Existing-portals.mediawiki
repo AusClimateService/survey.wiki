@@ -35,7 +35,7 @@ Survey of existing portals:
 |- 
 | EasyXDI || https://easyxdi.com/ || Asset risk || You can search and analyse the extreme weather and climate risk on any infrastructure or property anywhere in the world from now to 2100
 |-
-| Example || Example || Example || Example
+| (USA) National Weather Service Enhanced Data Display || https://preview.weather.gov/edd/ || Meteorological Hydrological || Shows areas with current advisories and warnings with impact information (population, area, infrastructure)
 |- 
 | Example || Example || Example || Example
 |- 
