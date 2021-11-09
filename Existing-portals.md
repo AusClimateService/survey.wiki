@@ -70,3 +70,9 @@ Fire, temperature, and rainfall outlooks
 [Seasonal trend](https://effis.jrc.ec.europa.eu/apps/effis.statistics.portal/seasonal-trend/EU)
 [Current situation viewer](https://effis.jrc.ec.europa.eu/apps/effis_current_situation/index.html)
 
+### [IPCC WGI Interactive Atlas](https://interactive-atlas.ipcc.ch/)
+**Hazards**
+Climatalogical
+
+**Notes**
+Explore changes in heat, precipitation, wind, snow/ice, coastal elements 
