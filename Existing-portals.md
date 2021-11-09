@@ -3,29 +3,16 @@ Survey of existing portals:
 ## Australian region
 
 [GA Australian Exposure Information Platform (AEIP)](https://www.aeip.ga.gov.au/)
-#### Hazards
-#### Notes
+##### Hazards
+Assessing exposure
+##### Notes
 The Australian Exposure Information Platform (AEIP) provides information on building, businesses and people; public facilities and infrastructure assets; agricultural commodities, and environmental holdings within Australia.
 
-
-{| class="wikitable" style="width:6em;"
-|+ Existing portals
-|-
-! Name !! Link !! Hazards included !! Notes
-|-
-| GA Australian Exposure Information Platform (AEIP) || https://www.aeip.ga.gov.au/ || NA || The Australian Exposure Information Platform (AEIP) provides information on building, businesses and people; public facilities and infrastructure assets; agricultural commodities, and environmental holdings within Australia.
-|-
-| NRMA wild weather tracker || https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather || Weather (past) || Seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
-|-
-| Example || Example || Example || Example
-|- 
-| Example || Example || Example || Example
-|- 
-| Example || Example || Example || Example
-|-
-| Example || Example || Example || Example
-|}
-
+[NRMA wild weather tracker](https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather)
+##### Hazards
+Weather (past) - using past weather to evaluate location risk
+##### Notes
+Seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
 
 ## International
 
