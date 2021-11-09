@@ -77,7 +77,7 @@ Climatalogical
 **Notes**
 Explore changes in heat, precipitation, wind, snow/ice, coastal elements using the [regional synthesis](https://interactive-atlas.ipcc.ch/regional-synthesis)
 
-### [KNMI Climate Explorer](https://climexp.knmi.nl/start.cgi)
+### [(WMO) KNMI Climate Explorer](https://climexp.knmi.nl/start.cgi)
 
 **Hazards**
 Explore and derive climatalogical data to identify possible hazards.
