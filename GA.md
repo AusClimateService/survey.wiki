@@ -2,14 +2,11 @@
 
 Access to nationally consistent exposure information is fundamental for all decision makers. The Australian Exposure Information Platform (AEIP) provides information on building, businesses and people; public facilities and infrastructure assets; agricultural commodities, and environmental holdings within Australia.
 
-- can obtain Australian Exposure Information within Geoscience Australia’s interactive mapping application.
-- 
-
 **Access**
 
 	1. Freely available, Geoscience Australia supports and encourages the dissemination and exchange of information provided on the website (with attribution to: © Commonwealth of Australia (Geoscience Australia) 2021.) Creative Commons Attribution 4.0 International Licence.
 	2. Intermediate to advanced users
-	3. What format is the information provided in? How can the data/information be interrogated (extract/download or request, visualise, analyse, feed into downstream models)?
+	3. Interactive mapping application, can apply for custom exposure reports for selected exposure themes and regions. 
 
 Information provided
 
