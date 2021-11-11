@@ -9,12 +9,7 @@ This collection includes portals which can be used to:
 
 ### [GA Australian Exposure Information Platform (AEIP)](https://github.com/AusClimateService/survey/wiki/GA)
 
-https://www.aeip.ga.gov.au/
-**Hazards**
-Assessing exposure
 
-**Notes**
-The Australian Exposure Information Platform (AEIP) provides information on building, businesses and people; public facilities and infrastructure assets; agricultural commodities, and environmental holdings within Australia.
 
 ### [NRMA wild weather tracker](https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather)
 **Hazards**
