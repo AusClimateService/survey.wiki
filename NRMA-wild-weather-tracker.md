@@ -1,9 +1,11 @@
 [NRMA wild weather tracker](https://www.nrma.com.au/nrma-insurance-launches-wild-weather-tracker-help-communities-prepare-extreme-weather)
+
+
 **Access**
 
 	1. Availability: Freely available, seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
-	2. Skill necessary: Best for intermediate users of web applications.
-	3. Data outputs: Interactive mapping application, can apply for custom exposure reports for selected exposure themes and regions. Exposure Reports provides a detailed statistical summary of the 'elements', within a user defined area of interest. An application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
+	2. Skill necessary: No specialist skill required.
+	3. Data outputs: Report showing statistical analysis of most impacted regions based on insurance claims.
 
 **Information origin and target audience**
 
