@@ -8,7 +8,7 @@ Access to nationally consistent exposure information is fundamental for all deci
 	2. Skill necessary: Best for intermediate users of web applications.
 	3. Data outputs: Interactive mapping application, can apply for custom exposure reports for selected exposure themes and regions. Exposure Reports provides a detailed statistical summary of the 'elements', within a user defined area of interest. An application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
 
-Information provided
+**Information origin and target audience**
 
 	1. Audience: Who is the target audience?
 	2. Funding and delivery: How was the portal developed (e.g. funded by an initiative like ACS)
