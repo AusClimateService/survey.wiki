@@ -9,9 +9,7 @@ This collection includes portals which can be used to:
 
 [GA Australian Exposure Information Platform (AEIP)](https://github.com/AusClimateService/survey/wiki/GA) - Exposure assessment
 
-[NRMA wild weather tracker](https://github.com/AusClimateService/survey/wiki/NRMA-wild-weather-tracker)
-
-
+[NRMA wild weather tracker](https://github.com/AusClimateService/survey/wiki/NRMA-wild-weather-tracker) - Past weather hazard assessment - using past weather to evaluate location risk
 
 ### [NHP](https://water-outlook.prod.service.bom.gov.au/)
 ### [Long Paddock – QLD Future Climate](https://www.longpaddock.qld.gov.au/qld-future-climate/)
