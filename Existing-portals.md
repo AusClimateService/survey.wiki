@@ -21,6 +21,14 @@ Weather (past) - using past weather to evaluate location risk
 **Notes**
 Seasonal analysis of insurance claims data - to help people prepare and protect themselves against wild weather. The tracker will be released quarterly after every season to show the impact of severe weather in NSW, QLD and the ACT.
 
+### [NHP](https://water-outlook.prod.service.bom.gov.au/)
+### [Long Paddock – QLD Future Climate](https://www.longpaddock.qld.gov.au/qld-future-climate/)
+### [NARClim](https://climatechange.environment.nsw.gov.au/)
+### [SA Climate Ready](https://data.environment.sa.gov.au/Climate/SA-Climate-Ready/Pages/default.aspx)
+### [Climate Change in Australia](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.climatechangeinaustralia.gov.au%2Fen%2Fprojects%2Fvictorian-climate-projections-2019%2Fvcp19-accessing-datasets%2F&data=04%7C01%7Cdoerte.jakob%40bom.gov.au%7C0a1427ad40be45e02e8708d9685c34a3%7Cd1ad7db597dd4f2b816e50d663b7bb94%7C0%7C0%7C637655567488151370%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=iox9dFNUHo%2BE7zMRJPcuFlFmvNL5J2BPyQrIufEV5z4%3D&reserved=0)
+### Climate Futures Tasmania
+
+
 # International
 
 ### [Forecast Based Financing (IFRC)](https://www.forecast-based-financing.org/)
@@ -89,3 +97,6 @@ Explore and derive climatalogical data to identify possible hazards.
 
 **Notes**
 The KNMI Climate Explorer is a tool to investigate the climate. Start by selecting a class of climate data from the right-hand menu. After you have selected the time series or fields of interest, you will be able to investigate it, correlate it to other data, and generate derived data from it.
+
+
+
