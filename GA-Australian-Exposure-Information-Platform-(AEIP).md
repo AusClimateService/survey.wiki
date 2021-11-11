@@ -6,7 +6,7 @@ Access to nationally consistent exposure information is fundamental for all deci
 
 	1. Availability: Freely available, Geoscience Australia supports and encourages the dissemination and exchange of information provided on the website (with attribution to: © Commonwealth of Australia (Geoscience Australia) 2021.) Creative Commons Attribution 4.0 International Licence.
 	2. Skill necessary: Best for intermediate users of web applications.
-	3. Data outputs: Interactive mapping application, can apply for custom exposure reports for selected exposure themes and regions. Exposure Reports provides a detailed statistical summary of the 'elements', within a user defined area of interest. An application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
+	3. Data outputs: Interactive mapping application, can apply for custom exposure reports for selected exposure themes and regions. Exposure Reports provides a detailed statistical summary of the 'elements', within a user defined area of interest. An application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems. Tabulated data.
 
 **Information origin and target audience**
 
