@@ -5,7 +5,7 @@ Access to nationally consistent exposure information is fundamental for all deci
 **Access**
 
 	1. Freely available, Geoscience Australia supports and encourages the dissemination and exchange of information provided on the website (with attribution to: © Commonwealth of Australia (Geoscience Australia) 2021.) Creative Commons Attribution 4.0 International Licence.
-	2. Intermediate to advanced users
+	2. Best for intermediate users of web applications.
 	3. Interactive mapping application, can apply for custom exposure reports for selected exposure themes and regions. 
 
 Information provided
