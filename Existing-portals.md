@@ -7,7 +7,9 @@ This collection includes portals which can be used to:
 
 # Australian region
 
-### [GA Australian Exposure Information Platform (AEIP)](https://www.aeip.ga.gov.au/)
+### [GA Australian Exposure Information Platform (AEIP)](https://github.com/AusClimateService/survey/wiki/GA)
+
+https://www.aeip.ga.gov.au/
 **Hazards**
 Assessing exposure
 
