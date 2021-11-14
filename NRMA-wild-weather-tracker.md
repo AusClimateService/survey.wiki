@@ -9,10 +9,10 @@
 
 **Information origin and target audience**
 
-	1. Audience: Who is the target audience?
-	2. Funding and delivery: How was the portal developed (e.g. funded by an initiative like ACS)
-	3. Sectors: General public, certain sectors
-	4. Level of expertise: Lay person, expert user – climate expertise?
+	1. Audience: General public
+	2. Funding and delivery: Private enterprise (insurance company) 
+	3. Sectors: Insurance
+	4. Level of expertise: Lay person
 
 What information is provided?
 
