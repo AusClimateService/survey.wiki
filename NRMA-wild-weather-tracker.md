@@ -24,21 +24,20 @@ What information is provided?
 	6. Currency of information – updated quarterly
 	7. Confidence/Uncertainty - NA
 	8. Metadata – NA
-	9. Documentation – what supporting information is provided with the data, e.g. how the data was produced and caveats/known issues
+	9. Documentation – NA
 
 How is the information provided?
 
-	1. Maps/Graphics/Tables
-	2. Storylines/Scenarios/Degree warming
-	3. Metrics – extremes, averages, thresholds, user defined
+	1. Tables and written summaries
+	2. past weather  - no outlook information
+	3. Metrics – spatial comparison of % of cliams
 
 Support
 
-	1. Is the portal operational/being maintained?
-	2. Is there an underpinning service?
+	NA
 
 Strengths/Weaknesses/Consolidation
 
-	1. What can we build on?
-	2. Where can we enhance?
-	3. Can we consolidate the information with those from other portals/what we are planning to provide?
+	1. What can we build on? Use impact information for our severe weather database
+	2. Where can we enhance? Link with future projections for the regions, adapt for other regions
+	3. Can we consolidate the information with those from other portals/what we are planning to provide? Yes
