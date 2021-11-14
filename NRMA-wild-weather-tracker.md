@@ -30,7 +30,7 @@ How is the information provided?
 
 	1. Tables and written summaries
 	2. past weather  - no outlook information
-	3. Metrics – spatial comparison of % of cliams
+	3. Metrics – spatial comparison of % of claims
 
 Support
 
