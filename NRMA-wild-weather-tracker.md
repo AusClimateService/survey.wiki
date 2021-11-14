@@ -16,14 +16,14 @@
 
 What information is provided?
 
-	1. Datasets – which data is the information based on
-	2. Time – historical/projections (periods) – seamless?
-	3. Space – what region is covered (State/national/intenational), what spatial resolution (LGA level?)
-	4. Parameters/Event Types – meteorological/climatological, hazard, exposure, vulnerability, impact; compound events? – is there alignment with ACS plans?
-	5. Qualitative or quantitative information
-	6. Currency of information – when was the information last updated
-	7. Confidence/Uncertainty
-	8. Metadata – what information is provided about the data – how was the data post-processed, what is known about evaluation/quality/versions
+	1. Datasets – the information based on insurance claims and severe weather observations
+	2. Time – historical
+	3. Space – NSW, QLD and the ACT
+	4. Parameters/Event Types – meteorological hazard impacts
+	5. Quantitative information
+	6. Currency of information – updated quarterly
+	7. Confidence/Uncertainty - NA
+	8. Metadata – NA
 	9. Documentation – what supporting information is provided with the data, e.g. how the data was produced and caveats/known issues
 
 How is the information provided?
