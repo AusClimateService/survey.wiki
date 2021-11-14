@@ -10,10 +10,10 @@ Access to nationally consistent exposure information is fundamental for all deci
 
 **Information origin and target audience**
 
-	1. Audience: Who is the target audience?
-	2. Funding and delivery: How was the portal developed (e.g. funded by an initiative like ACS)
-	3. Sectors: General public, certain sectors
-	4. Level of expertise: Lay person, expert user – climate expertise?
+	1. Audience: key stakeholders involved in emergency management situation awareness, risk assessments, impact analysis research, and disaster management.
+	2. Funding and delivery: Partnership between Bushfire & Natural Hazard CRC and Geoscience Australia
+	3. Sectors: Emergency management, but open to general public, infrastructure planning
+	4. Level of expertise: Intermediate user of web based applications
 
 What information is provided?
 
