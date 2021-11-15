@@ -16,8 +16,9 @@ Access to nationally consistent exposure information is fundamental for all deci
 	4. Level of expertise: Intermediate user of web based applications
 
 What information is provided?
+Here is an [example report](file:///C:/Users/nbenger/Desktop/ACS/OnkaparingaReport/AEIP_Report_Onkaparinga%20Report.html) for the Onkaparinga Council LGA in South Australia. 
 
-	1. Datasets – which data is the information based on
+	1. Datasets – various sources depend on the report
 	2. Time – historical/projections (periods) – seamless?
 	3. Space – what region is covered (State/national/intenational), what spatial resolution (LGA level?)
 	4. Parameters/Event Types – meteorological/climatological, hazard, exposure, vulnerability, impact; compound events? – is there alignment with ACS plans?
