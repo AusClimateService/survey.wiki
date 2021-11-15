@@ -1,8 +1,10 @@
 [Long Paddock – QLD Future Climate](https://www.longpaddock.qld.gov.au/qld-future-climate/)
 
+The Science Division from the Department of Environment and Sciences (DES) developed comprehensive set of high resolution climate change projections for Queensland to underpin the Queensland Climate Adaptation Strategy (Q-CAS). 
+
 **Access**
 
-	1. Availability: Who can access the information? Is a subscription required? Are there costs involved? What are the licencing arrangements?
+	1. Availability: Freely available. © The State of Queensland 2021, unless otherwise noted, all copyright material available on or through this website is licensed under a Creative Commons Attribution 4.0 International licence (CC BY 4.0) - excludes gov logos and TM protected materials etc see [copyright link](https://www.qld.gov.au/legal/copyright).
 	2. Skill necessary: What technical capability is required?
 	3. Data outputs: What format is the information provided in? How can the data/information be interrogated (extract/download or request, visualise, analyse, feed into downstream models)?
 
