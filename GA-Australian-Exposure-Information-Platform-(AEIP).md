@@ -29,7 +29,7 @@ What information is provided?
 
 How is the information provided?
 
-	1. Report. Also an application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
+	1. Report, a download link will be emailed to a supplied address. Also an application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
 	2. Storylines/Scenarios/Degree warming
 	3. Metrics – extremes, averages, thresholds, user defined
 
