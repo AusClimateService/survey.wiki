@@ -19,9 +19,9 @@ What information is provided?
 Here is an [example report](file:///C:/Users/nbenger/Desktop/ACS/OnkaparingaReport/AEIP_Report_Onkaparinga%20Report.html) for the Onkaparinga Council LGA in South Australia. 
 
 	1. Datasets – various sources depend on the report
-	2. Time – historical/projections (periods) – seamless?
+	2. Time – current view of exposure
 	3. Space – Can be LGA level, an imported shapefile, or a drawn polygon
-	4. Parameters/Event Types – meteorological/climatological, hazard, exposure, vulnerability, impact; compound events? – is there alignment with ACS plans?
+	4. Hazard and exposure Types – select from long list of hazard type which include various meteorological. Exposure types agricultural, building, business, environment, infrastructure, institution, 
 	5. Qualitative or quantitative information
 	6. Currency of information – when was the information last updated
 	7. Confidence/Uncertainty
