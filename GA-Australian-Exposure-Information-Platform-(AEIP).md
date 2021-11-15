@@ -20,7 +20,7 @@ Here is an [example report](file:///C:/Users/nbenger/Desktop/ACS/OnkaparingaRepo
 
 	1. Datasets – various sources depend on the report
 	2. Time – historical/projections (periods) – seamless?
-	3. Space – what region is covered (State/national/intenational), what spatial resolution (LGA level?)
+	3. Space – Can be LGA level, an imported shapefile, or a drawn polygon
 	4. Parameters/Event Types – meteorological/climatological, hazard, exposure, vulnerability, impact; compound events? – is there alignment with ACS plans?
 	5. Qualitative or quantitative information
 	6. Currency of information – when was the information last updated
