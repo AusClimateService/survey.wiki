@@ -11,9 +11,9 @@ This collection includes portals which can be used to:
 
 [NRMA wild weather tracker](https://github.com/AusClimateService/survey/wiki/NRMA-wild-weather-tracker) - Past weather hazard assessment - using past weather to evaluate location risk
 
-[NHP](https://github.com/AusClimateService/survey/wiki/Long-Paddock-%E2%80%93-QLD-Future-Climate)
+[Long Paddock – QLD Future Climate](https://github.com/AusClimateService/survey/wiki/Long-Paddock-%E2%80%93-QLD-Future-Climate)
 
-### [Long Paddock – QLD Future Climate](https://www.longpaddock.qld.gov.au/qld-future-climate/)
+### [NHP](https://water-outlook.prod.service.bom.gov.au/)
 ### [NARClim](https://climatechange.environment.nsw.gov.au/)
 ### [SA Climate Ready](https://data.environment.sa.gov.au/Climate/SA-Climate-Ready/Pages/default.aspx)
 ### [Climate Change in Australia](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.climatechangeinaustralia.gov.au%2Fen%2Fprojects%2Fvictorian-climate-projections-2019%2Fvcp19-accessing-datasets%2F&data=04%7C01%7Cdoerte.jakob%40bom.gov.au%7C0a1427ad40be45e02e8708d9685c34a3%7Cd1ad7db597dd4f2b816e50d663b7bb94%7C0%7C0%7C637655567488151370%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=iox9dFNUHo%2BE7zMRJPcuFlFmvNL5J2BPyQrIufEV5z4%3D&reserved=0)
