@@ -16,31 +16,31 @@ Access to nationally consistent exposure information is fundamental for all deci
 	4. Level of expertise: Intermediate user of web based applications
 
 What information is provided?
-Here is an [example report](file:///C:/Users/nbenger/Desktop/ACS/OnkaparingaReport/AEIP_Report_Onkaparinga%20Report.html) for the Onkaparinga Council LGA in South Australia. 
 
 	1. Datasets – various sources depend on the report
 	2. Time – current view of exposure
 	3. Space – Can be LGA level, an imported shapefile, or a drawn polygon
 	4. Hazard and exposure Types – select from long list of hazard type which include various meteorological. Exposure types agricultural, building, business, environment, infrastructure, institution, 
 	5. Qualitative or quantitative information
-	6. Currency of information – when was the information last updated
-	7. Confidence/Uncertainty
-	8. Metadata – what information is provided about the data – how was the data post-processed, what is known about evaluation/quality/versions
-	9. Documentation – what supporting information is provided with the data, e.g. how the data was produced and caveats/known issues
+	6. Currency of information – 2021
+	7. Confidence/Uncertainty - NA
+	8. Metadata – NA
+	9. Documentation – NA
 
 How is the information provided?
+Here is an [example report](file:///C:/Users/nbenger/Desktop/ACS/OnkaparingaReport/AEIP_Report_Onkaparinga%20Report.html) for the Onkaparinga Council LGA in South Australia. 
 
-	1. Report, a download link will be emailed to a supplied address. Also an application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
-	2. Storylines/Scenarios/Degree warming
-	3. Metrics – extremes, averages, thresholds, user defined
+	1. Report, summary tables, a download link will be emailed to a supplied address, shape files, json file, Excel file. Also an application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
+	2. Storylines/Scenarios/Degree warming - NA
+	3. Metrics – NA
 
 Support
 
-	1. Is the portal operational/being maintained?
-	2. Is there an underpinning service?
+	1. Is the portal operational/being maintained? Yes, can subscribe for email updates
+	2. Is there an underpinning service? Self service
 
 Strengths/Weaknesses/Consolidation
 
-	1. What can we build on?
-	2. Where can we enhance?
-	3. Can we consolidate the information with those from other portals/what we are planning to provide?
+	1. What can we build on? Collaborate with GA, ABS to better use the information and incorporate it into our products
+	2. Where can we enhance? Defining vulnerable communities
+	3. Can we consolidate the information with those from other portals/what we are planning to provide? With GA and ABS support
