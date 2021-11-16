@@ -28,7 +28,6 @@ What information is provided?
 	9. Documentation – NA
 
 How is the information provided?
-Here is an [example report](file:///C:/Users/nbenger/Desktop/ACS/OnkaparingaReport/AEIP_Report_Onkaparinga%20Report.html) for the Onkaparinga Council LGA in South Australia. 
 
 	1. Report, summary tables, a download link will be emailed to a supplied address, shape files, json file, Excel file. Also an application programming interface has been created for software developers wanting to incorporate the exposure report capability within their own systems.
 	2. Storylines/Scenarios/Degree warming - NA
