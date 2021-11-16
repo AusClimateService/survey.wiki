@@ -13,6 +13,9 @@ This collection includes portals which can be used to:
 
 [Long Paddock – QLD Future Climate](https://github.com/AusClimateService/survey/wiki/Long-Paddock-%E2%80%93-QLD-Future-Climate)
 
+
+### HEVI
+### NBIC
 ### [NHP](https://water-outlook.prod.service.bom.gov.au/)
 ### [NARClim](https://climatechange.environment.nsw.gov.au/)
 ### [SA Climate Ready](https://data.environment.sa.gov.au/Climate/SA-Climate-Ready/Pages/default.aspx)
